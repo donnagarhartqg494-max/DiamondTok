@@ -1,0 +1,20 @@
+{
+  "expo": {
+    "name": "DiamondTok",
+    "slug": "diamondtok",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.diamondstudios.diamondtok"
+    },
+    "android": {
+      "package": "com.diamondstudios.diamondtok",
+      "adaptiveIcon": {
+        "backgroundColor": "#080B12"
+      }
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
