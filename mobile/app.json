@@ -2,19 +2,27 @@
   "expo": {
     "name": "DiamondTok",
     "slug": "diamondtok",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "orientation": "portrait",
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.diamondstudios.diamondtok"
+      "bundleIdentifier": "com.diamondstudios.diamondtok",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "DiamondTok needs access to select a video for preview."
+      }
     },
     "android": {
       "package": "com.diamondstudios.diamondtok",
-      "adaptiveIcon": {
-        "backgroundColor": "#080B12"
-      }
+      "adaptiveIcon": { "backgroundColor": "#080B12" }
     },
+    "plugins": [
+      ["expo-image-picker", {
+        "photosPermission": "DiamondTok needs access to your library to choose videos.",
+        "cameraPermission": "DiamondTok can use the camera when recording is added."
+      }],
+      "expo-video"
+    ],
     "assetBundlePatterns": ["**/*"]
   }
 }
