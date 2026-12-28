@@ -31,7 +31,7 @@
     "assetBundlePatterns": [
       "**/*"
     ],
-    "owner": "diamond_games",
+    "owner": "diamondgamess-team",
     "extra": {
       "eas": {
         "projectId": "2904be9f-ead9-46bb-b986-68a0be73b7fe"
