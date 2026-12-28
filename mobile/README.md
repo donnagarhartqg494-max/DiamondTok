@@ -2,20 +2,14 @@
 
 Cross-platform iOS and Android app built with Expo + React Native.
 
-## Run locally
-
+## Run
 ```bash
 cd mobile
 npm install
 npx expo start
 ```
 
-Scan the QR code with Expo Go (where supported), or run on an iOS Simulator / Android Emulator.
-
-## Build for iOS and Android
-
-Install EAS CLI and sign in to an Expo account:
-
+## Build both platforms
 ```bash
 npm install -g eas-cli
 eas login
@@ -23,23 +17,20 @@ eas build:configure
 eas build --platform all --profile preview
 ```
 
-A production iOS build requires Apple Developer signing and App Store review. Android distribution requires the appropriate Android signing configuration.
+## Working in this version
+- Native iOS and Android app shell.
+- Real video playback for a public sample clip using Expo Video.
+- Pick a video from the device library and preview it.
+- Add the selected clip to the local demo feed (not uploaded to a server).
+- Search within the local demo feed.
+- Likes and selected theme saved on the device.
+- Night, Graphite and Light themes.
+- Diamond Premium demo toggle.
 
-## Current implementation
+## Still requires external setup
+- Shared online feed and video uploads require a backend, storage bucket, moderation and content rules.
+- TikTok Login Kit requires a registered/approved app in TikTok for Developers. The app must use the official OAuth flow; it must never ask for a TikTok password. Client secrets must stay on a trusted backend.
+- TikTok Login Kit does not grant unrestricted access to TikTok's private feed, DMs or all creator features.
+- Real subscriptions require Apple In-App Purchase and Google Play Billing, server-side receipt validation and store review. The current Premium switch is only a local demo.
 
-- Shared native app code for iOS and Android.
-- Home feed UI with clearly labelled demo cards (not real TikTok videos).
-- Search, create, inbox, and profile navigation placeholders.
-- Theme selection: Night, Graphite, Light.
-- Diamond Premium demo state (not a paid subscription).
-- TikTok connection explainer placeholder.
-
-## TikTok integration
-
-The app does not collect TikTok passwords and does not imitate TikTok's sign-in screen. Real account connection must be implemented with TikTok's approved Login Kit / OAuth flow after the app is registered and approved in TikTok for Developers. Client secrets must remain on a trusted backend, never in this repository or a mobile bundle.
-
-TikTok Login Kit does not grant unrestricted access to TikTok's private feed, messages, or all creator features. Only approved scopes and APIs can be used.
-
-## Important
-
-This is an initial native app scaffold, not a finished TikTok client. Real video playback, upload, social feed, messaging, backend accounts, paid subscriptions, and moderation still need their own approved services and implementation.
+This is an early development build, not a finished TikTok replacement. The sample clip is public test media, not TikTok content.
