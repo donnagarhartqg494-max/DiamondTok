@@ -14,15 +14,23 @@
     },
     "android": {
       "package": "com.diamondstudios.diamondtok",
-      "adaptiveIcon": { "backgroundColor": "#080B12" }
+      "adaptiveIcon": {
+        "backgroundColor": "#080B12"
+      }
     },
     "plugins": [
-      ["expo-image-picker", {
-        "photosPermission": "DiamondTok needs access to your library to choose videos.",
-        "cameraPermission": "DiamondTok can use the camera when recording is added."
-      }],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "DiamondTok needs access to your library to choose videos.",
+          "cameraPermission": "DiamondTok can use the camera when recording is added."
+        }
+      ],
       "expo-video"
     ],
-    "assetBundlePatterns": ["**/*"]
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "owner": "diamond_games"
   }
 }
