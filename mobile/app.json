@@ -7,7 +7,7 @@
     "userInterfaceStyle": "automatic",
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.diamondstudios.diamondtok",
+      "bundleIdentifier": "app.amethyst4184.corn1816",
       "infoPlist": {
         "NSPhotoLibraryUsageDescription": "DiamondTok needs access to select a video for preview."
       }
